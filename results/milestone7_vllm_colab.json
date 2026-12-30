@@ -1,0 +1,15 @@
+{
+  "device": "Colab T4 GPU",
+  "dtype": "float16",
+  "single_request": {
+    "new_tokens": 50,
+    "seconds": 0.3555,
+    "tok_per_sec": 140.64
+  },
+  "multi_request_shared_prefix": {
+    "num_requests": 4,
+    "total_new_tokens": 72,
+    "seconds": 0.1856,
+    "tok_per_sec": 387.91
+  }
+}

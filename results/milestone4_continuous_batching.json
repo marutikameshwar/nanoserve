@@ -1,0 +1,59 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dtype": "float32",
+  "device": "cpu",
+  "block_size": 16,
+  "max_batch_size": 3,
+  "num_requests": 5,
+  "total_new_tokens": 88,
+  "total_steps": 31,
+  "max_decode_batch_size": 3,
+  "solo_seconds": 10.6225,
+  "continuous_batch_seconds": 6.1165,
+  "solo_tok_per_sec": 8.28,
+  "continuous_batch_tok_per_sec": 14.39,
+  "speedup": 1.74,
+  "all_blocks_freed": true,
+  "requests": [
+    {
+      "seq_id": 0,
+      "prompt_len": 36,
+      "max_new_tokens": 10,
+      "num_generated": 10,
+      "finished_at_step": 10,
+      "exact_match": true
+    },
+    {
+      "seq_id": 1,
+      "prompt_len": 56,
+      "max_new_tokens": 30,
+      "num_generated": 30,
+      "finished_at_step": 30,
+      "exact_match": true
+    },
+    {
+      "seq_id": 2,
+      "prompt_len": 34,
+      "max_new_tokens": 8,
+      "num_generated": 8,
+      "finished_at_step": 8,
+      "exact_match": true
+    },
+    {
+      "seq_id": 3,
+      "prompt_len": 43,
+      "max_new_tokens": 24,
+      "num_generated": 24,
+      "finished_at_step": 31,
+      "exact_match": true
+    },
+    {
+      "seq_id": 4,
+      "prompt_len": 43,
+      "max_new_tokens": 16,
+      "num_generated": 16,
+      "finished_at_step": 25,
+      "exact_match": true
+    }
+  ]
+}

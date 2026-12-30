@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.env
+
+# Personal study notes & agent instructions (kept local only)
+AGENTS.md
+NOTES.md
+MILESTONE*_GUIDE.md
+MILESTONE*_ANSWERS.md
+

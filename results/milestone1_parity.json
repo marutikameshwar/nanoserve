@@ -1,0 +1,124 @@
+{
+  "logits": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dtype": "float32",
+    "device": "cpu",
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "prompts": [
+      {
+        "index": 0,
+        "seq_len": 43,
+        "max_abs_diff": 6.699562072753906e-05,
+        "mean_abs_diff": 4.64669528810191e-06,
+        "last_token_max_abs_diff": 1.71661376953125e-05,
+        "hf_next_token_id": 785,
+        "nano_next_token_id": 785,
+        "top1_match": true
+      },
+      {
+        "index": 1,
+        "seq_len": 56,
+        "max_abs_diff": 8.7738037109375e-05,
+        "mean_abs_diff": 4.714624083135277e-06,
+        "last_token_max_abs_diff": 2.193450927734375e-05,
+        "hf_next_token_id": 1249,
+        "nano_next_token_id": 1249,
+        "top1_match": true
+      },
+      {
+        "index": 2,
+        "seq_len": 43,
+        "max_abs_diff": 6.699562072753906e-05,
+        "mean_abs_diff": 4.738686584460083e-06,
+        "last_token_max_abs_diff": 2.6226043701171875e-05,
+        "hf_next_token_id": 95456,
+        "nano_next_token_id": 95456,
+        "top1_match": true
+      },
+      {
+        "index": 3,
+        "seq_len": 43,
+        "max_abs_diff": 0.0001125335693359375,
+        "mean_abs_diff": 4.933839136356255e-06,
+        "last_token_max_abs_diff": 2.002716064453125e-05,
+        "hf_next_token_id": 785,
+        "nano_next_token_id": 785,
+        "top1_match": true
+      },
+      {
+        "index": 4,
+        "seq_len": 44,
+        "max_abs_diff": 6.699562072753906e-05,
+        "mean_abs_diff": 4.830410489375936e-06,
+        "last_token_max_abs_diff": 1.9073486328125e-05,
+        "hf_next_token_id": 40,
+        "nano_next_token_id": 40,
+        "top1_match": true
+      }
+    ]
+  },
+  "greedy_generation": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dtype": "float32",
+    "device": "cpu",
+    "max_new_tokens": 50,
+    "prompts": [
+      {
+        "index": 0,
+        "prompt": "What is the capital of France, and what river flows through it?",
+        "prompt_len": 43,
+        "hf_num_new_tokens": 50,
+        "nano_num_new_tokens": 50,
+        "matched_tokens": 50,
+        "exact_match": true,
+        "hf_seconds": 20.3512,
+        "nano_seconds": 20.2942
+      },
+      {
+        "index": 1,
+        "prompt": "Solve step by step: if a train travels 60 miles in 1.5 hours, what is its average speed?",
+        "prompt_len": 56,
+        "hf_num_new_tokens": 50,
+        "nano_num_new_tokens": 50,
+        "matched_tokens": 50,
+        "exact_match": true,
+        "hf_seconds": 23.1927,
+        "nano_seconds": 22.9227
+      },
+      {
+        "index": 2,
+        "prompt": "Write a short Python function that checks whether a string is a palindrome.",
+        "prompt_len": 43,
+        "hf_num_new_tokens": 50,
+        "nano_num_new_tokens": 50,
+        "matched_tokens": 50,
+        "exact_match": true,
+        "hf_seconds": 20.1009,
+        "nano_seconds": 20.7137
+      },
+      {
+        "index": 3,
+        "prompt": "Explain in two sentences why the sky appears blue during the day.",
+        "prompt_len": 43,
+        "hf_num_new_tokens": 50,
+        "nano_num_new_tokens": 50,
+        "matched_tokens": 50,
+        "exact_match": true,
+        "hf_seconds": 21.5863,
+        "nano_seconds": 20.2631
+      },
+      {
+        "index": 4,
+        "prompt": "Once upon a time in a small coastal town, the lighthouse keeper noticed",
+        "prompt_len": 44,
+        "hf_num_new_tokens": 50,
+        "nano_num_new_tokens": 50,
+        "matched_tokens": 50,
+        "exact_match": true,
+        "hf_seconds": 20.6728,
+        "nano_seconds": 21.2121
+      }
+    ]
+  }
+}

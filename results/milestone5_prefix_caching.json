@@ -1,0 +1,39 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dtype": "float32",
+  "device": "cpu",
+  "block_size": 16,
+  "num_requests": 4,
+  "max_new_tokens": 20,
+  "total_prompt_tokens": 326,
+  "prefill_tokens_cached": 192,
+  "prefill_tokens_computed": 134,
+  "cache_hit_ratio": 0.589,
+  "no_prefix_cache_seconds": 5.475,
+  "prefix_cache_seconds": 4.426,
+  "speedup": 1.24,
+  "all_exact_match": true,
+  "all_blocks_freed": true,
+  "requests": [
+    {
+      "seq_id": 0,
+      "prompt_len": 82,
+      "exact_match": true
+    },
+    {
+      "seq_id": 1,
+      "prompt_len": 81,
+      "exact_match": true
+    },
+    {
+      "seq_id": 2,
+      "prompt_len": 83,
+      "exact_match": true
+    },
+    {
+      "seq_id": 3,
+      "prompt_len": 80,
+      "exact_match": true
+    }
+  ]
+}

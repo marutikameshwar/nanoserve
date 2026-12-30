@@ -1,0 +1,66 @@
+{
+  "environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.11.15",
+    "torch": "2.16.0+cpu",
+    "device": "cpu",
+    "dtype": "float32",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "block_size": 16
+  },
+  "vllm": {
+    "available": false,
+    "reason": "ModuleNotFoundError: No module named 'vllm'",
+    "note": "vLLM requires Linux + CUDA (or supported server accelerators) and is not natively supported on Windows CPU. No vLLM numbers were fabricated."
+  },
+  "single_request": {
+    "prompt_len": 43,
+    "new_tokens": 50,
+    "hf_kv_cache": {
+      "seconds": 5.3264,
+      "tok_per_sec": 9.39
+    },
+    "nanoserve_uncached": {
+      "seconds": 20.2002,
+      "tok_per_sec": 2.48
+    },
+    "nanoserve_simple_kv": {
+      "seconds": 5.5852,
+      "tok_per_sec": 8.95,
+      "vs_uncached_speedup": 3.62,
+      "vs_hf_kv_ratio": 0.95
+    },
+    "nanoserve_paged_kv": {
+      "seconds": 5.8144,
+      "tok_per_sec": 8.6,
+      "vs_uncached_speedup": 3.47,
+      "vs_hf_kv_ratio": 0.92
+    },
+    "parity_simple_vs_paged_exact": true,
+    "parity_uncached_vs_simple_exact": true,
+    "hf_new_tokens": 50
+  },
+  "multi_request_shared_prefix": {
+    "num_requests": 4,
+    "total_prompt_tokens": 234,
+    "total_new_tokens": 72,
+    "hf_sequential_kv": {
+      "seconds": 8.4393,
+      "tok_per_sec": 8.53
+    },
+    "nanoserve_continuous_batch": {
+      "seconds": 5.2959,
+      "tok_per_sec": 13.6,
+      "vs_hf_sequential_speedup": 1.59
+    },
+    "nanoserve_continuous_batch_prefix_cache": {
+      "seconds": 4.7403,
+      "tok_per_sec": 15.19,
+      "prefill_tokens_cached": 96,
+      "prefill_tokens_computed": 138,
+      "cache_hit_ratio": 0.41,
+      "vs_hf_sequential_speedup": 1.78,
+      "vs_no_prefix_cache_speedup": 1.12
+    }
+  }
+}

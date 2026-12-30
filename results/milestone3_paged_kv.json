@@ -1,0 +1,59 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dtype": "float32",
+  "device": "cpu",
+  "block_size": 16,
+  "max_new_tokens": 50,
+  "prompts": [
+    {
+      "index": 0,
+      "prompt_len": 43,
+      "seq_len_stored": 92,
+      "blocks_used": 6,
+      "exact_match": true,
+      "matched_tokens": 50,
+      "simple_kv_seconds": 5.6248,
+      "paged_kv_seconds": 5.733
+    },
+    {
+      "index": 1,
+      "prompt_len": 56,
+      "seq_len_stored": 105,
+      "blocks_used": 7,
+      "exact_match": true,
+      "matched_tokens": 50,
+      "simple_kv_seconds": 5.7067,
+      "paged_kv_seconds": 5.7775
+    },
+    {
+      "index": 2,
+      "prompt_len": 43,
+      "seq_len_stored": 92,
+      "blocks_used": 6,
+      "exact_match": true,
+      "matched_tokens": 50,
+      "simple_kv_seconds": 5.3812,
+      "paged_kv_seconds": 5.5744
+    },
+    {
+      "index": 3,
+      "prompt_len": 43,
+      "seq_len_stored": 92,
+      "blocks_used": 6,
+      "exact_match": true,
+      "matched_tokens": 50,
+      "simple_kv_seconds": 5.3397,
+      "paged_kv_seconds": 5.5295
+    },
+    {
+      "index": 4,
+      "prompt_len": 44,
+      "seq_len_stored": 93,
+      "blocks_used": 6,
+      "exact_match": true,
+      "matched_tokens": 50,
+      "simple_kv_seconds": 5.2554,
+      "paged_kv_seconds": 5.6022
+    }
+  ]
+}
