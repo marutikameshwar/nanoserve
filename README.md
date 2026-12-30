@@ -18,6 +18,25 @@ Built milestone by milestone with a **test-first** workflow, explicit tensor sha
 
 ---
 
+## Architecture
+
+```mermaid
+flowchart LR
+    Client["Client (curl / OpenAI SDK)"] -->|"POST /v1/chat/completions"| API["FastAPI Server (server.py)"]
+    API -->|"SSE stream or JSON"| Client
+    API -->|"Record latency, tokens & cache hits"| Metrics["MetricsCollector (/metrics)"]
+
+    API -->|"Enqueue Request"| Engine["ContinuousBatchingEngine (engine.py)"]
+    Engine -->|"1. Batched decode (active reqs)"| Model["QwenForCausalLM (model.py)"]
+    Engine -->|"2. Admit & prefill suffix"| Model
+
+    Model <-->|"read_kv / write_kv (2 KV heads)"| PagedKV["PagedKVCache (paged_kv.py)"]
+    PagedKV -->|"Fixed-size blocks + block tables"| Pool["Physical KV Pool (24 layers)"]
+    PagedKV -->|"Chain-hashed full blocks + ref counts"| Prefix["Prefix Cache"]
+```
+
+---
+
 ## Project Structure
 
 ```text
